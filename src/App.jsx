@@ -7,12 +7,18 @@ import Fitness from './components/Fitness'
 import { BrowserRouter, Routes,Route,Link } from 'react-router-dom'
 import "./App.css"
 import Navbar from './components/Navbar'
+import {useContext} from 'react'
+import { ThemeContext } from './context/ThemeContext'
 
 
 
 const App = () => {
+
+  const {theme} = useContext(ThemeContext)
+
   return (
-    <div>
+    
+    <div className={theme}>
       <BrowserRouter>
        <Navbar/>
      
@@ -26,6 +32,7 @@ const App = () => {
       </BrowserRouter>
       
     </div>
+    
   )
 }
 

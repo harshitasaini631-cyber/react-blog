@@ -15,7 +15,7 @@ console.log(BollywoodData)
       <>
       <Link to={`/post/${bollydata.id}`}>
         <h1>{bollydata.title}</h1>
-        <img src={bollydata.img_url}/>
+        <img src={bollydata.img_url} width="100px"/>
       </Link>
       </>
     ))}

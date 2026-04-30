@@ -1,16 +1,41 @@
-# React + Vite
+# Context API 
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+we can pass the data directly to any component by avoiding props drilling.
 
-Currently, two official plugins are available:
+## Steps:
+1. Create a context
+```
+const userContext = createContext()
+```
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+2. Provider
+```
+<userContext().Provider value={state or updateState or function which you want to pass}
+{children}
+</userContext.Provider>
+```
 
-## React Compiler
+3. Use context
+```
+use the data in the component by applying useContext() Hook
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+4. Wrap the component inside the provider
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# React Interview questions / important exam questions
+1. virtual dom - reconcilation and difing algorithm
+2. single page application and why react spa?
+3. jsx and babel
+4. what is one way data binding?
+5. explain state and props.d/b state and props 
+6. life cycle methods : mounting, updating and unmounting
+7. how to manage a state in react by using usestate hook? eg.
+8. how useeffect hook replace life cycle method. 
+how to fetch api in use effect?
+9. create two counter button when you click on the first button the pop up should appear every time.
+when u clickon the second button the pop up will not appear only the counter will increase. 
+10. how to perform routing in react. create 4 pages and perform routing. 
+11. explain form handling in react. synthetic event. prevent default. display the data.
+12. what are the disadvantages pf props drilling. how to overcome it in react. 
+13. explain context api and how to pass data by using context api.
+ 
